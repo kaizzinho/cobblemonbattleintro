@@ -1,6 +1,6 @@
 # Cobblemon Battle Introduction ⚔️
 
-![Version](https://img.shields.io/badge/version-1.0-blue)
+![Version](https://img.shields.io/badge/version-1.1.0-blue)
 ![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-62B47A?logo=minecraft&logoColor=white)
 ![Fabric](https://img.shields.io/badge/Fabric-Loader%200.17.2%2B-DBB69B?logo=minecraft&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-Fabric%20Language%20Kotlin-7F52FF?logo=kotlin&logoColor=white)
@@ -847,10 +847,10 @@ The public GitHub repository is maintained as a **portfolio and source reference
 
 Because of that, a fresh clone is **not guaranteed to be directly buildable**. End users should install the compiled release JAR instead of rebuilding the project from the public repository.
 
-Release `1.0` targets Minecraft `1.21.1`, Cobblemon `1.8.4`, Fabric Loader `0.17.2+`, and Java `21`. The release artifact is named:
+Release `1.1.0` targets Minecraft `1.21.1`, Cobblemon `1.8.4`, Fabric Loader `0.17.2+`, and Java `21`. The release artifact is named:
 
 ```text
-cobblemon-battle-introduction-1.0.jar
+cobblemon-battle-introduction-1.1.0.jar
 ```
 
 The source remains visible for review under the project's **All Rights Reserved (ARR)** license. Source visibility does not grant permission to copy, reuse, adapt, redistribute, or publish modified builds except where explicitly allowed by [LICENSE](LICENSE).
@@ -1708,10 +1708,10 @@ O repositório público no GitHub é mantido como **portfólio e referência do 
 
 Por isso, um clone novo **não tem garantia de compilar diretamente**. Usuários finais devem instalar o JAR compilado da release em vez de reconstruir o projeto a partir do repositório público.
 
-A release `1.0` tem como target Minecraft `1.21.1`, Cobblemon `1.8.4`, Fabric Loader `0.17.2+` e Java `21`. O artefato da release usa o nome:
+A release `1.1.0` tem como target Minecraft `1.21.1`, Cobblemon `1.8.4`, Fabric Loader `0.17.2+` e Java `21`. O artefato da release usa o nome:
 
 ```text
-cobblemon-battle-introduction-1.0.jar
+cobblemon-battle-introduction-1.1.0.jar
 ```
 
 O código permanece visível para consulta sob a licença **All Rights Reserved (ARR)** do projeto. A visibilidade do código não concede permissão para copiar, reutilizar, adaptar, redistribuir ou publicar builds modificados, exceto nos casos permitidos explicitamente em [LICENSE](LICENSE).
